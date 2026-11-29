@@ -9,10 +9,11 @@ paddock 은 AI 작업 흐름(규칙·역할·스킬·게이트·harness 매핑)�
 - **작업 문서(분석·기준·판정·회고)는 별도 private 레포 paddock-specs 에 둔다** — 이 레포 checkout 옆 `../paddock-specs`.
   작업 하나 = `<일감 ID>-<슬러그>/` 폴더, 단계 산출물은 번호 파일(00-analysis.md, …). 방향은 그 레포의 00-project.md
 - **이 레포는 공개될 수 있다.** 일감 번호·홈 경로·사용자 이름·작업 원자료를 커밋하지 않는다. `docs/` 는 사용자용 문서만
-  (아직 없음). `scripts/check.sh` 의 「공개」 검사가 이것을 본다
+  (`reference.md` — README 의 자세한 판). `scripts/check.sh` 의 「공개」 검사가 이것을 본다
 
 ## 레이아웃
 
+- `README.md`(영문) · `README_KO.md`(한국어) — 같은 내용을 두 언어로. 한쪽을 고치면 다른 쪽도 같은 커밋에서 고친다. 자세한 내용은 `docs/reference.md`(한국어)
 - `.claude-plugin/` — `plugin.json`(버전 원본) · `marketplace.json`(이 레포 자체가 마켓플레이스, `paddock@paddock`)
 - `skills/` — 플러그인 스킬: `adopt`(깔기·설계 변경) · `sync`(버전 갱신·재감사·되돌려 보내기)
 - `bin/` — 결정적 도구 `paddock-render`(render·apply·sync) · `paddock-check`. 플러그인 bin 이라 세션 PATH 에 들어간다
