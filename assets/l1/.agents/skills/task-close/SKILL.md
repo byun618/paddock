@@ -87,6 +87,7 @@ head 는 `{{BUNDLE_PREFIX}}{{BUNDLE_NAME}}`, 실린 자식은 그 `handoff-main.
   `02-kickoff.md` 가 인용한 learnings 가 이번에 실수를 막았는지·빗나갔는지도 대조한다 — 빗나갔으면 고치거나 지운다.
 - **재검토도 이때 한다** — `.agents/learnings/` 영역 파일(README 제외) 머리의 `Last reviewed` 를 훑어 90일을 넘었거나 상한에 닿은 파일을 README 「상한과 압축」대로 전체 검토한다.
   일감 기록에 기대지 않고 직접 찾는다.
+  같은 자리에서 **모델 교체 재검토**도 한다 — 항목마다 `Observed` 의 모델을 `.agents/defaults.md` 그 역할의 모델과 대조해, 다르거나 `Observed` 가 없는 항목을 README 「상한과 압축」대로 본다.
 - 채택분·재검토 결과는 4단계와 같은 임시 worktree + PR 로 {{BASE_BRANCH}} 에 넣는다(코드 레포 공개 파일). 스킬·규칙 개선처럼 짧은 승격 줄이 아닌 것은 여기서 고치지 않고 새 일감 후보로 적는다.
 - 채택·기각·보류와 이유를 `close.md` 에 적는다. 제안이 「없음」이면 「없음」 한 줄.
 
