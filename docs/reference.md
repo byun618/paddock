@@ -138,7 +138,7 @@ claude plugin update paddock@paddock
 | 슬롯 | 자리 | 내용 |
 | --- | --- | --- |
 | `D1` | `AGENTS.md` 머리 | 프로젝트 소개 |
-| `D3` | task-start | 일감 트래커 읽기·상태 전이 |
+| `D3` | task-start | 일감 트래커 읽기·상태 전이 — 단계(분석·구현·검증 등)→상태 대응표 |
 | `D5` | validation | 「네이티브 실행」 — 사용자가 실제로 쓰는 설치·실행 경로 |
 | `D6` | validation · task-coordinate | 건드리면 안 되는 사용자 데이터·직렬 자원 |
 | `D7` | task-coordinate | 테스트 계층 — 빠른 확인과 최종 관문 |
