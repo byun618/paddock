@@ -125,7 +125,7 @@ paddock-check "<대상>" --require-filled      # l1 을 끈 레포는 --require-
 
 - 훅: `git -C <대상> config core.hooksPath` 가 계획과 같은지, `command -v gitleaks` — 없으면 「첫 커밋이 막힌다, 설치 필요」를 보고 맨 위에
 - `l2` 를 켰고 그 도구가 설치돼 있으면 `node .agents/harness/capability-check.mjs runtime --tool <도구>` 도 돌린다. 없으면 「공백」으로 보고
-- `defaults.md` 에 적은 에이전트 도구마다 `.agents/agent-tools.md` 의 **명령 블록**(세션을 띄우지 않는 확인)을 한 번 돌려 결과(있음/없음/확인 실패·사용률)를 보고에 싣는다.
+- `defaults.md` 에 적은 에이전트 도구와 외부 서치 도구(D13)마다 `.agents/agent-tools.md` 의 **명령 블록**(세션을 띄우지 않는 확인)을 한 번 돌려 결과(있음/없음/확인 실패·사용률)를 보고에 싣는다.
   세션을 띄워 화면을 읽어야 하는 확인(Grok 한도 등)은 하지 않는다 — 대상 디렉터리의 trust 를 사람이 치우기 전이라 화면이 막히고, 첫 작업의 task-start 가 한다.
   지정 리뷰어가 「없음」이면 보고 맨 위에 — 첫 작업의 리뷰가 대체 구성으로 돈다
 - 실패하면 고친다 — 고정 부분 drift 면 그 파일을 렌더본으로 되돌리고, 슬롯이 비었으면 채운다. 같은 실패가 두 번이면 멈추고 보고
